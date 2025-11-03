@@ -1,0 +1,36 @@
+name: madrasi_store
+description: A South Indian franchise store Flutter app
+publish_to: "none"
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Your existing app deps
+  supabase_flutter: ^2.10.3
+  cached_network_image: ^3.4.1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # ✅ Launcher icon generator
+  flutter_launcher_icons: ^0.14.4
+
+# ✅ Launcher icon configuration (Android + iOS)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # ✅ Ensure this file exists: assets/icon.png
+  assets:
+    - assets/icon.png
